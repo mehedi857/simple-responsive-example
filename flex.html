@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flex</title>
+    <style>
+        .container{
+            
+            display: flex;
+            gap: 10px;
+        }
+        .fles{
+            background-color: brown;
+            border-radius: 5px;
+            
+        }
+
+        .container2{
+            display: flex;
+            margin-top: 10px;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .items{
+            width: 100px;
+            height: 100px;
+            background-color: burlywood;
+            border: 1px solid darkred;
+        }
+
+
+
+        @media screen and (max-width:576px) {
+            .container{
+                flex-direction: column;
+            }
+        }
+        @media screen and (min-width:576px) and (max-width:992px) {
+            .container{
+                flex-direction: column;
+               grid-template-columns: repeat(2, 1fr);
+               background-color: cadetblue;
+               color: cadetblue;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>Flex responsive</h2>
+    <div class="container">
+        <div class="fles">
+            <h2>First </h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sunt optio ullam repellendus nam nisi natus perferendis, laborum cupiditate provident facilis eum dolore repellat a nostrum tempora ducimus dolores fugiat magni?</p>
+        </div>
+        <div class="fles">
+            <h2>second</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga quia quaerat quo sequi modi architecto consequuntur voluptate minima? Possimus, sit reiciendis. Quae nulla repudiandae praesentium aperiam commodi labore cupiditate beatae?</p>
+        </div>
+        <div class="fles">
+            <h2>second</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga quia quaerat quo sequi modi architecto consequuntur voluptate minima? Possimus, sit reiciendis. Quae nulla repudiandae praesentium aperiam commodi labore cupiditate beatae?</p>
+        </div>
+        <div class="fles">
+            <h2>second</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga quia quaerat quo sequi modi architecto consequuntur voluptate minima? Possimus, sit reiciendis. Quae nulla repudiandae praesentium aperiam commodi labore cupiditate beatae?</p>
+        </div>
+       
+    </div>
+     <div class="container2">
+            <div class="items">Items-1</div>
+            <div class="items">Items-2</div>
+            <div class="items">Items-3</div>
+            <div class="items">Items-4</div>
+            <div class="items">Items-5</div>
+            <div class="items">Items-6</div>
+            <div class="items">Items-7</div>
+            <div class="items">Items-8</div>
+            <div class="items">Items-9</div>
+            <div class="items">Items-10</div>
+        </div>
+</body>
+</html>
