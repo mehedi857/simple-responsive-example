@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gird area layout</title>
+    <style>
+        .header , .nav , .main , .sidebar , .advertise , .footer{
+            background-color: cadetblue;
+            border-radius: 5px;
+            padding: 10px;
+            border: 2px solid tomato;
+        }
+        .header{
+            grid-area: header;
+        }
+        .nav{
+            grid-area: nav;
+        }
+        .main{
+            grid-area: main;
+        }
+        .sidebar{
+            grid-area: sidebar;
+        }
+        .advertise{
+            grid-area: advertise;
+        }
+        .footer{
+            grid-area: footer;
+        }
+        .container{
+            display: grid;
+            gap: 20px;
+            grid-template-areas: 
+            "header header header header "
+            " nav main main sidebar"
+            " nav main main advertise "
+            "footer footer footer footer "
+            ;
+        }
+        @media screen and (max-width:576px) {
+            .container{
+                grid-template-areas: 
+                "header"
+                "nav"
+                "main"
+                "sidebar"
+                "advertise"
+                "footer"
+                ;
+            }
+        }
+        @media screen and (min-width: 576px) and (max-width: 992px) {
+            .container{
+                grid-template-areas: 
+                "header header header "
+                " nav nav nav"
+                " sidebar main main "
+                " advertise footer footer "
+                ;
+            }
+        }
+    </style>
+</head>
+<body class="container">
+    <header class="header">
+        <H2>The header</H2>
+    </header>
+    <nav class="nav">
+        <ul>
+           <li><a href="">nav -1</a></li>
+           <li><a href="">nav -2</a></li>
+           <li><a href="">nav -3</a></li>
+        </ul>
+    </nav>
+    <main class="main">
+        <!-- article*2>h3{Main Article $}+p>lorem -->
+         <article>
+            <h3>Main Article 1</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Incidunt ducimus mollitia atque dolorem perspiciatis saepe labore. Cumque expedita sequi saepe, quisquam ipsum dolore veniam animi culpa reprehenderit provident, quasi vero.</p>
+         </article>
+         <article>
+            <h3>Main Article 2</h3>
+            <p>Impedit quaerat omnis laborum expedita nesciunt distinctio, aut veritatis eligendi praesentium natus saepe molestias laudantium hic assumenda magni architecto sint porro qui quam dolores reprehenderit nostrum. Quas voluptas nisi quos!</p>
+         </article>
+    </main>
+    
+        <div class="sidebar">
+            <h3>Sidebae</h3>
+        </div>
+        <div class="advertise">
+            <h3>Advertise</h3>
+        </div>
+    
+    <footer class="footer">
+        <h3>The Footer</h3>
+    </footer>
+</body>
+</html>
